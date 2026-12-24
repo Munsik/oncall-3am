@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>새벽 3시 장애 당직 · On Call at 3 A.M.</title>
+<meta name="description" content="화면은 GREEN인데 서비스는 안 됩니다. 사건 3개, 결말 18개의 장애 대응 게임. An on-call incident game with three cases and 18 endings.">
+<link rel="canonical" href="https://munsik.github.io/oncall-3am/"><link rel="alternate" hreflang="ko" href="https://munsik.github.io/oncall-3am/?lang=ko"><link rel="alternate" hreflang="en" href="https://munsik.github.io/oncall-3am/?lang=en">
+<meta property="og:type" content="website"><meta property="og:url" content="https://munsik.github.io/oncall-3am/"><meta property="og:title" content="새벽 3시 장애 당직 · On Call at 3 A.M.">
+<meta property="og:description" content="화면은 GREEN인데 서비스는 안 됩니다. The screen says GREEN. The service is down."><meta property="og:image" content="https://munsik.github.io/oncall-3am/cover.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1320'/%3E%3Crect x='5' y='7' width='22' height='15' fill='%233ecf7c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<style>
+/* 한 장면: 비 오는 밤의 방. 방을 밝히는 빛은 모니터뿐이라, 클러스터 상태가 방 전체의 색을 바꾼다. */
+:root{color-scheme:dark;--room:#1c1320;--wall:#2a1c2f;--ink:#f7eee6;--dim:#bda9b8;--line:#4a3550;--paper:#f6e9d8;--paperink:#2b1a24;--g:#3ecf7c;--r:#ff3d2e;--y:#ffc93c;--glow:var(--g);--disp:'Black Han Sans','Apple SD Gothic Neo','Malgun Gothic',sans-serif;--mono:'IBM Plex Mono','D2Coding',Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--room);color:var(--ink);font:16px/1.5 'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border:0;border-radius:8px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+[hidden]{display:none!important}
+h1,h2{font-family:var(--disp);font-weight:400;line-height:1.08;margin:0}
+.cta{background:var(--paper);color:var(--paperink);font-weight:700;padding:12px 26px;font-size:18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#intro{position:relative;min-height:100%;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+#intro>svg{flex:1 1 230px;min-height:230px;width:100%;display:block}
+#intro .txt{position:relative;padding:28px max(5vw,16px) 34px;background:#120b16;padding-top:22px}
+#intro h1{font-size:clamp(38px,6vw,58px)}
+#intro p{max-width:46em;margin:10px 0 16px}
+#cases{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1180px}#cases button{background:var(--paper);color:var(--paperink);text-align:left;padding:14px 16px;display:flex;flex-direction:column;gap:3px}#cases button:hover{background:#fff}#cases .sel{outline:4px solid var(--y);outline-offset:3px}#cases b{font:400 24px/1.15 var(--disp)}#cases span{font-size:15px;line-height:1.4;flex:1}#cases small{font-size:13px;color:#8a4a3c}#rank{color:var(--dim);font-size:14px;margin:14px 0 0}@media(max-width:700px){#cases{grid-template-columns:1fr;gap:8px}#cases button{padding:10px 14px}}
+#lang{position:absolute;right:max(5vw,16px);top:22px;background:var(--wall);padding:0 18px;font-weight:600}@media(max-width:700px){#lang{top:-36px}}.buzz{animation:bz 1.6s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes bz{0%,44%,100%{transform:none}4%,12%,20%,28%,36%{transform:translate(-3px,1px) rotate(-2deg)}8%,16%,24%,32%,40%{transform:translate(3px,-1px) rotate(2deg)}}
+#intro #by{font-size:14px;color:var(--dim);margin:4px 0 0}#by a{color:var(--y)}
+.rain line{animation:rn .7s linear infinite}@keyframes rn{from{transform:translate(12px,-60px)}to{transform:translate(-12px,60px)}}
+</style>
+<section id="intro">
+<svg viewBox="0 0 1200 580" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#241c49"/><stop offset="1" stop-color="#5a3560"/></linearGradient>
+<radialGradient id="gl"><stop stop-color="#3ecf7c" stop-opacity=".5"/><stop offset="1" stop-color="#3ecf7c" stop-opacity="0"/></radialGradient><clipPath id="win"><rect x="90" y="50" width="400" height="300"/></clipPath></defs>
+<rect x="-1500" width="4200" height="760" fill="#2a1c2f"/>
+<g clip-path="url(#win)"><rect x="90" y="50" width="400" height="300" fill="url(#sky)"/>
+<path d="M90 350V240h50v-40h56v60h34v-90h48v70h40v-36h62v56h30v-80h44v50h40v120z" fill="#33224a"/>
+<path d="M90 350v-60h70v-30h48v44h60v-60h40v50h70v-34h50v40h70v50z" fill="#22172f"/>
+<g fill="#ffc93c"><rect x="246" y="192" width="8" height="10"/><rect x="262" y="214" width="8" height="10"/><rect x="152" y="214" width="8" height="10"/><rect x="420" y="190" width="8" height="10"/><rect x="180" y="276" width="8" height="10"/><rect x="284" y="262" width="8" height="10"/></g>
+<g class="rain" stroke="#b9b2e6" stroke-width="2" opacity=".5" id="rainlines"></g></g>
+<g fill="none" stroke="#120b16" stroke-width="14"><rect x="90" y="50" width="400" height="300"/><path d="M290 50v300"/></g>
+<ellipse cx="740" cy="300" rx="430" ry="330" fill="url(#gl)"/>
+<rect x="-1500" y="500" width="4200" height="260" fill="#120b16"/><rect x="-1500" y="500" width="4200" height="12" fill="#5d3f4c"/>
+<path d="M700 440h90l14 62H686z" fill="#0d080f"/><rect x="540" y="150" width="410" height="296" rx="14" fill="#0d080f"/>
+<rect x="556" y="166" width="378" height="252" fill="#3ecf7c"/><text x="745" y="324" text-anchor="middle" font-family="Black Han Sans,sans-serif" font-size="98" fill="#0d3a21">GREEN</text>
+<path d="M812 150c0-34 18-52 52-52 40 0 62 18 66 52z" fill="#0d080f"/><circle cx="818" cy="118" r="26" fill="#0d080f"/><path d="M795 108l2-28 18 14zM822 94l18-14 3 28z" fill="#0d080f"/><path d="M806 121q6 6 11 0M822 121q6 6 11 0" stroke="#3ecf7c" stroke-width="3" fill="none"/><path d="M926 146c34 4 30 44 8 62" stroke="#0d080f" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M330 512c0-70 40-112 108-112 64 0 100 40 108 112z" fill="#5a3560"/><path d="M330 512c0-70 40-112 108-112-40 26-54 66-56 112z" fill="#43284a"/><circle cx="534" cy="470" r="42" fill="#d9a184"/><path d="M494 470c-6-48 24-66 56-56 26 8 32 30 28 46-26-14-50-12-84 10z" fill="#120b16"/>
+<path d="M546 482q7 5 13 0" stroke="#5d2f2a" stroke-width="3" fill="none"/>
+<g id="phw"><g class="buzz"><rect x="985" y="430" width="70" height="112" rx="10" fill="#f6e9d8" transform="rotate(12 1020 486)"/><rect x="993" y="442" width="54" height="84" rx="4" fill="#ff3d2e" transform="rotate(12 1020 486)"/><path d="M968 452q-14 22-4 46M1078 450q16 24 4 50" stroke="#f6e9d8" stroke-width="5" fill="none" stroke-linecap="round"/></g></g>
+</svg>
+<div class="txt"><button id="lang"></button><h1>새벽 3시 장애 당직</h1>
+<p>전화가 울립니다. 화면은 GREEN인데 사람들은 안 된다고 합니다. 시간은 실제로 흐르고, 무엇을 할지는 전부 직접 고릅니다.</p>
+<div id="cases"></div><p id="rank"></p><p id="by"><a id="src0" href="https://munsik.github.io/engineering-notes/">Engineering Notes</a> <span>글의 실측과 진단 순서를 바탕으로 만들었습니다. 목소리는 AI 음성입니다.</span></p></div>
+</section>
+
+<style>
+#game{--lamp:color-mix(in srgb,var(--glow) 30%,transparent);position:relative;min-height:100%;height:100%;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) 310px;gap:0 18px;padding:10px max(1.6vw,14px) 14px;max-width:1360px;margin:auto}
+#lamp{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 42% 30%,var(--lamp2,#3ecf7c44),transparent 68%);transition:opacity .4s}
+#hud{grid-column:1/-1;display:flex;align-items:flex-end;gap:6px 26px;padding-bottom:8px;min-height:74px}
+#hud div b{display:block;font:400 clamp(22px,3vw,32px)/1 var(--disp);font-variant-numeric:tabular-nums}
+#hud div{font-size:13px;color:var(--dim)}#hud div b{color:var(--ink)}
+#hud button{background:var(--wall);padding:0 14px;font-size:14px}
+#cat{width:96px;height:66px;margin:0 0 -9px auto;flex:none}
+#mon{background:#0d080f;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px;min-height:0;overflow:auto}
+#top{display:grid;grid-template-columns:minmax(150px,.62fr) 1fr;gap:10px;flex:none}
+#hl{background:var(--glow);color:#120b16;padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;transition:background .08s}
+#hl b{font:400 clamp(32px,5vw,62px)/1 var(--disp)}#hl span{font-size:14px;font-weight:600}
+#cv{width:100%;height:196px;display:block;background:var(--room)}
+#con{flex:1 1 130px;min-height:130px;overflow:auto;font:14px/1.55 var(--mono);background:var(--room);padding:10px 12px;margin:0;white-space:pre-wrap}
+#con .c{color:var(--y)}#con .b{color:#ff8a7d}#con .o{color:#7fe5a8}#con .n{color:var(--dim)}
+#act{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:7px;flex:none}
+#act button{position:relative;overflow:hidden;background:var(--wall);text-align:left;padding:7px 11px;line-height:1.3;font-weight:600;font-size:15px}
+#act button small{display:block;font:13px/1.3 var(--mono);color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#act button:hover{background:#3a2741}#act button:disabled{opacity:.45;cursor:default}
+#act .bad{background:#4b1b22}#act .arm{background:var(--r);color:#fff}#act .arm small{color:#fff}
+#act i{position:absolute;left:0;bottom:0;height:4px;background:var(--y);width:0}
+#ph{background:var(--paper);color:var(--paperink);border-radius:26px;border:9px solid #0d080f;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+#ph h2{font-size:18px;padding:12px 14px 8px;display:flex;justify-content:space-between;align-items:center;min-height:42px}#ph.on h2{background:#2b1a24;color:var(--paper)}#bars{display:flex;gap:3px;align-items:center;height:22px;visibility:hidden}.on #bars{visibility:visible}#bars i{width:4px;height:100%;background:var(--g);transform:scaleY(.15)}#ms{flex:1;overflow:auto;padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px}
+.m{background:#fff;padding:8px 11px;border-radius:4px 14px 14px 14px;font-size:15px;line-height:1.42;align-self:flex-start;max-width:94%}.m b{display:block;font-size:13px;color:#8a4a3c}
+.m.me{align-self:flex-end;background:#2b1a24;color:var(--paper);border-radius:14px 4px 14px 14px}
+.rp{display:grid;gap:6px}.rp button{background:#e9cfae;color:var(--paperink);padding:8px 12px;font-size:15px;text-align:left;line-height:1.35;font-weight:600}
+#mon{position:relative}#kit{position:sticky;bottom:0;margin-top:-168px;min-height:168px;background:#4a3550;border-radius:10px;display:flex;align-items:flex-end;gap:16px;padding:0 16px;flex:none;z-index:2;border:3px solid var(--y)}#kit svg{width:min(42%,250px);display:block}#kit div{padding:18px 0;flex:1}#kit b{display:block;font:400 22px/1.2 var(--disp);margin-bottom:10px}#kit .cta{font-size:16px;padding:8px 16px}
+.shake{animation:sh .5s}@keyframes sh{20%{transform:translate(-7px,3px)}40%{transform:translate(6px,-3px)}60%{transform:translate(-4px,2px)}80%{transform:translate(3px,0)}}
+#pz{position:fixed;inset:0;background:#1c1320f2;display:grid;place-content:center;justify-items:center;gap:18px;z-index:5;padding:20px;text-align:center}#pz h2{font-size:42px}
+@media(max-width:819px){#game{height:auto;grid-template:auto auto auto/minmax(0,1fr);gap:8px}#hud{gap:6px 16px;flex-wrap:wrap;min-height:0;padding:0}#cat{width:74px;height:52px}#ph{order:1;border-width:5px;border-radius:16px}#ph h2{font-size:16px;min-height:32px;padding:5px 12px}#ms{max-height:196px;padding:9px}#mon{order:2;overflow:visible;padding:8px}#con{flex:none;height:180px}#act{grid-template-columns:1fr 1fr}#cv{height:170px}}
+@media(max-width:480px){#top{grid-template-columns:1fr}#hl{flex-direction:row;align-items:center;gap:12px;padding:8px 12px}#hl b{font-size:34px}#act button{font-size:14px}}
+</style>
+<main id="game" hidden><div id="lamp"></div>
+<div id="hud"><div><b id="clk">03:07:00</b>현재 시각</div><div><b id="fail">0</b><span id="cl"></span></div><div><b id="tr">3 / 5</b>동료 신뢰</div>
+<svg id="cat" viewBox="0 0 96 66" aria-hidden="true"><path d="M30 66c0-28 14-40 34-40s30 14 30 40z" fill="#0d080f"/><circle cx="30" cy="36" r="21" fill="#0d080f"/><path id="ear" d="M11 28l1-22 15 11zM34 17L49 6l1 22z" fill="#0d080f"/><g id="sl" stroke="#f6e9d8" stroke-width="2.5" fill="none"><path d="M18 38q4 5 9 0M33 38q4 5 9 0"/></g><g id="aw" hidden><circle cx="22" cy="36" r="6.5" fill="#ffc93c"/><circle cx="38" cy="36" r="6.5" fill="#ffc93c"/><circle cx="22" cy="36" r="2.6"/><circle cx="38" cy="36" r="2.6"/></g></svg>
+<button id="snd" aria-pressed="true">소리 켜짐</button><button id="pau">일시정지</button></div>
+<section id="mon" aria-label="모니터"><div id="top"><div id="hl" aria-live="assertive"><span>Cluster health</span><b id="hw">GREEN</b><span id="hs">노드 3대</span></div><canvas id="cv" role="img" aria-label="애플리케이션과 노드 3대의 연결 상태"></canvas></div>
+<pre id="con" tabindex="0" aria-label="콘솔 출력" aria-live="polite"></pre><div id="act"></div>
+<div id="kit" hidden><svg viewBox="0 0 260 130" aria-hidden="true"><path d="M60 130c-8-62 34-92 92-90 60 2 92 40 88 90z" fill="#0d080f"/><circle cx="66" cy="62" r="44" fill="#0d080f"/><path d="M26 46l2-44 32 22zM76 22L106 2l2 44z" fill="#0d080f"/><circle cx="50" cy="60" r="12" fill="#ffc93c"/><circle cx="84" cy="60" r="12" fill="#ffc93c"/><ellipse cx="50" cy="60" rx="3" ry="9"/><ellipse cx="84" cy="60" rx="3" ry="9"/><path d="M62 78h10l-5 6z" fill="#ff8a7d"/><path d="M67 84q-6 8-13 3M67 84q6 8 13 3M40 78l-30-5M40 83l-29 5M94 78l30-5M94 83l29 5" stroke="#f6e9d8" stroke-width="2" fill="none"/></svg><div><b>고양이가 키보드에 올라왔다</b><button id="petn" class="cta"></button></div></div></section>
+<aside id="ph" aria-label="휴대폰"><h2><span id="who">메시지</span><span id="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></h2><div id="ms" aria-live="polite"></div></aside>
+<div id="pz" hidden><h2>일시정지</h2><p>시간과 소리가 멈췄습니다.</p><button class="cta" id="res">계속하기</button></div>
+</main>
+
+<style>
+#end{max-width:1080px;margin:auto;padding:44px max(4vw,16px) 60px}
+#end h1{font-size:clamp(34px,6vw,60px)}#end>p{max-width:40em;font-size:17px}#ec{background:var(--paper);color:var(--paperink);padding:12px 16px;border-radius:4px 16px 16px 16px;display:inline-block;margin:4px 0 0}#ec b{display:block;font-size:13px;color:#8a4a3c}
+#end h2{font-size:28px;margin:44px 0 12px}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:26px 0;border-top:3px solid var(--ink);padding-top:14px}.st b{display:block;font:400 clamp(26px,4.4vw,44px)/1.1 var(--disp)}.st span{font-size:14px;color:var(--dim)}
+.ln{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:10px;margin:7px 0;font-size:14px}.ln div{height:36px;background:var(--wall);position:relative;overflow:hidden}.ln i{position:absolute;top:0;bottom:0}
+#gap{color:var(--y);font-weight:700}
+#logl{padding:0;list-style:none;display:grid;gap:5px;font-size:15px}#logl li{display:grid;grid-template-columns:52px 1fr;gap:10px}#logl time{font-family:var(--mono);color:var(--dim)}
+#fx{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}#fx button{background:var(--paper);color:var(--paperink);text-align:left;padding:16px;font-weight:700;font-size:17px;display:flex;flex-direction:column;gap:8px}#fx span{font-weight:400;font-size:15px}#fx .y{background:var(--g)}#fx .x{background:var(--r);color:#fff}
+#ek{color:var(--dim);margin:0 0 8px}#dex{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}#dex li{background:var(--wall);color:var(--dim);padding:11px 14px;font-size:15px}#dex .f{background:var(--paper);color:var(--paperink);font-weight:600}#dex .n{background:var(--g);color:#120b16}
+.bt{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}.bt button:not(.cta){background:var(--wall);padding:0 20px;font-weight:600}
+#end a{color:var(--y)}#end small{font-size:14px;color:var(--dim);display:block;margin-top:26px;max-width:48em}
+@media(max-width:640px){.st{grid-template-columns:1fr 1fr}#fx{grid-template-columns:1fr}.ln{grid-template-columns:92px 1fr}}
+</style>
+<section id="end" hidden><p id="ek"></p><h1 id="et" tabindex="-1"></h1><p id="ep"></p><p id="ec"></p><div class="st" id="es"></div>
+<h2>화면과 실제 사이에 있었던 시간</h2><div id="tl"></div><p id="gap"></p>
+<p id="why"></p>
+<h2>내가 한 일</h2><ol id="logl"></ol>
+<h2>아침 회의: 무엇을 바꿀까요?</h2><div id="fx"></div>
+<h2>결말 도감</h2><ul id="dex"></ul>
+<div class="bt"><button class="cta" id="nxt"></button><button id="again">다시 하기</button><button id="menu">사건 고르기</button><button id="cp">결과 복사</button></div>
+<small><span id="src"></span> 목소리는 AI 음성 합성(Supertonic 3)으로 만들었습니다.<br>자세한 내용: <a id="lk" href="https://munsik.github.io/engineering-notes/operations/"></a> · <a id="rb" href="https://munsik.github.io/engineering-notes/operations/10-incident-runbook/">장애 대응 첫 30분</a></small>
+</section>
+
+<script src="voice.js"></script>
+<script src="en.js"></script>
+<script src="game.js"></script></body></html>

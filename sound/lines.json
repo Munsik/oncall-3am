@@ -1,0 +1,684 @@
+{
+ "voices": {
+  "cs": [
+   1,
+   1.12
+  ],
+  "tl": [
+   7,
+   1.08
+  ],
+  "hq": [
+   9,
+   1.0
+  ],
+  "net": [
+   8,
+   1.1
+  ],
+  "app": [
+   0,
+   1.1
+  ],
+  "me": [
+   5,
+   1.12
+  ],
+  "dev": [
+   3,
+   1.16
+  ],
+  "sec": [
+   4,
+   1.05
+  ],
+  "b0": [
+   0,
+   1
+  ],
+  "b1": [
+   2,
+   1
+  ],
+  "b2": [
+   3,
+   1
+  ],
+  "b3": [
+   8,
+   1
+  ]
+ },
+ "lines": [
+  {
+   "id": "c0",
+   "who": "cs",
+   "ko": "여보세요, 당직이시죠? 새벽에 죄송해요. 주문 조회가 안 된다는 전화가 계속 들어와요!",
+   "en": "Hello, is this on-call? Sorry to wake you. Customers keep calling, they can't look up their orders!"
+  },
+  {
+   "id": "a0",
+   "who": "app",
+   "ko": "주문 조회 API 응답 없음",
+   "ko_say": "주문 조회 에이피아이, 응답 없음.",
+   "en": "Order lookup API not responding"
+  },
+  {
+   "id": "c1",
+   "who": "cs",
+   "ko": "이거 장애인가요? 고객님들께 뭐라고 말씀드려요?",
+   "en": "Is this an outage? What should I tell the customers?"
+  },
+  {
+   "id": "r1",
+   "who": "me",
+   "ko": "화면은 GREEN이에요. 저희 쪽은 정상입니다.",
+   "ko_say": "화면은 그린이에요. 저희 쪽은 정상입니다.",
+   "en": "The screen is GREEN. Everything is fine on our side."
+  },
+  {
+   "id": "c2",
+   "who": "cs",
+   "ko": "고객이 오류 화면을 찍어서 보내셨는데요…? 이게 정상이에요?",
+   "ko_say": "고객님이 오류 화면을 찍어서 보내셨는데요? 이게 정상이에요?",
+   "en": "A customer just sent me a photo of the error page. Is that what fine looks like?"
+  },
+  {
+   "id": "r2",
+   "who": "me",
+   "ko": "확인 중이에요. 안 되는 게 정확히 뭔가요?",
+   "en": "I'm on it. What exactly isn't working?"
+  },
+  {
+   "id": "c3",
+   "who": "cs",
+   "ko": "주문 조회만요! 상품 검색은 잘 된대요.",
+   "en": "Only order lookup! They say product search works fine."
+  },
+  {
+   "id": "t1",
+   "who": "tl",
+   "ko": "모니터링은 GREEN이던데? 일단 싹 재시작하면 되는 거 아니야?",
+   "ko_say": "모니터링은 그린이던데? 일단 싹 재시작하면 되는 거 아니야?",
+   "en": "Monitoring says GREEN. Can't we just restart everything?"
+  },
+  {
+   "id": "r3",
+   "who": "me",
+   "ko": "네, 전부 재시작하겠습니다.",
+   "en": "OK, I'll restart everything."
+  },
+  {
+   "id": "r4",
+   "who": "me",
+   "ko": "잘되는 것까지 멈춥니다. 1분만 주세요.",
+   "ko_say": "잘되는 것까지 멈춥니다. 일 분만 주세요.",
+   "en": "That takes down what still works. Give me one minute."
+  },
+  {
+   "id": "t2",
+   "who": "tl",
+   "ko": "…오케이. 1분이다.",
+   "ko_say": "오케이. 일 분이다.",
+   "en": "Okay. One minute."
+  },
+  {
+   "id": "h1",
+   "who": "hq",
+   "ko": "왜 빨간불이 이제야 들어온 건가?",
+   "en": "Why did the red light only come on now?"
+  },
+  {
+   "id": "r5",
+   "who": "me",
+   "ko": "화면은 늦게 바뀝니다. 읽기는 처음부터 실패하고 있었습니다.",
+   "en": "The screen changes late. Reads were failing from the start."
+  },
+  {
+   "id": "h2",
+   "who": "hq",
+   "ko": "좋아. 원인까지 부탁하네.",
+   "en": "Good. Now find me the cause."
+  },
+  {
+   "id": "r6",
+   "who": "me",
+   "ko": "저도 방금 알았습니다.",
+   "en": "I only just found out myself."
+  },
+  {
+   "id": "h3",
+   "who": "hq",
+   "ko": "……",
+   "ko_say": "하아. 알겠네.",
+   "en": "……",
+   "en_say": "Hmm. I see."
+  },
+  {
+   "id": "t3",
+   "who": "tl",
+   "ko": "n3 서버는 직접 들어가 봤어? 죽은 거 맞아?",
+   "ko_say": "엔 쓰리 서버는 직접 들어가 봤어? 죽은 거 맞아?",
+   "en": "Did you log in to n3 yourself? Are we sure it is dead?",
+   "en_say": "Did you log in to N three yourself? Are we sure it is dead?"
+  },
+  {
+   "id": "c4",
+   "who": "cs",
+   "ko": "대기 고객이 너무 많아요. 언제쯤 될까요? ㅠㅠ",
+   "ko_say": "대기 고객이 너무 많아요. 언제쯤 될까요?",
+   "en": "So many customers are waiting. How much longer?"
+  },
+  {
+   "id": "h4",
+   "who": "hq",
+   "ko": "회의실 잡았네. 들어오게.",
+   "en": "I've booked a meeting room. Come in."
+  },
+  {
+   "id": "c5",
+   "who": "cs",
+   "ko": "어? 이제 상품 검색도 안 돼요!! 아까는 됐는데요?!",
+   "ko_say": "어? 이제 상품 검색도 안 돼요! 아까는 됐는데요!",
+   "en": "Wait, now product search is down too! It was working a minute ago!"
+  },
+  {
+   "id": "n1",
+   "who": "net",
+   "ko": "증상만으로는 저희도 어디를 봐야 할지 모르겠어요. 서버에서 확인하신 내용 있으세요?",
+   "en": "I can't tell where to look from symptoms alone. Did you find anything on the server?"
+  },
+  {
+   "id": "n2",
+   "who": "net",
+   "ko": "n3에서 통신이 전부 끊겼다고요. 스위치 포트 바로 볼게요.",
+   "ko_say": "엔 쓰리에서 통신이 전부 끊겼다고요. 스위치 포트 바로 볼게요.",
+   "en": "So n3 lost all its connections. I'll check the switch port now.",
+   "en_say": "So N three lost all its connections. I'll check the switch port now."
+  },
+  {
+   "id": "n3",
+   "who": "net",
+   "ko": "포트가 내려가 있었네요. 지금 올렸습니다.",
+   "en": "The port was down. I just brought it back up."
+  },
+  {
+   "id": "m0",
+   "who": "me",
+   "ko": "그린인데? 이상하네.",
+   "en": "It's green? That's strange."
+  },
+  {
+   "id": "m1",
+   "who": "me",
+   "ko": "어? 주문만 안 읽힌다.",
+   "en": "Huh. Only orders won't load."
+  },
+  {
+   "id": "m2",
+   "who": "me",
+   "ko": "엔 쓰리에만 있네.",
+   "en": "It's only on N three."
+  },
+  {
+   "id": "m3",
+   "who": "me",
+   "ko": "엔 쓰리가 빠졌구나. 죽은 건가?",
+   "en": "So N three dropped out. Is it dead?"
+  },
+  {
+   "id": "m4",
+   "who": "me",
+   "ko": "서버는 멀쩡한데, 네트워크가 끊겼네.",
+   "en": "The server is fine. It's the network."
+  },
+  {
+   "id": "m5",
+   "who": "me",
+   "ko": "재시작해도 그대로잖아.",
+   "en": "I restarted it, and nothing changed."
+  },
+  {
+   "id": "m6",
+   "who": "me",
+   "ko": "아직 아무 로그도 없네.",
+   "en": "No logs yet."
+  },
+  {
+   "id": "m7",
+   "who": "me",
+   "ko": "됐다! 붙었다.",
+   "en": "Yes, it is back online!"
+  },
+  {
+   "id": "x1",
+   "who": "tl",
+   "ko": "야, 빨간불 들어왔다!",
+   "en": "Hey, it just went red!"
+  },
+  {
+   "id": "e_early",
+   "who": "tl",
+   "ko": "장애? 무슨 장애? 화면은 계속 그린이었는데?",
+   "en": "Outage? What outage? It was green the whole time."
+  },
+  {
+   "id": "e_clean",
+   "who": "tl",
+   "ko": "고생했어. 원인까지 깔끔하네. 들어가서 자.",
+   "en": "Nice work. You even found the cause. Go get some sleep."
+  },
+  {
+   "id": "e_ok",
+   "who": "tl",
+   "ko": "일단 살렸네. 근데 원인이 정확히 뭐였어?",
+   "en": "Well, you saved it. But what was the actual cause?"
+  },
+  {
+   "id": "e_restart",
+   "who": "tl",
+   "ko": "고치긴 했는데. 재시작은 왜 한 거야?",
+   "en": "You fixed it. But why did you restart everything?"
+  },
+  {
+   "id": "e_empty",
+   "who": "cs",
+   "ko": "저기, 화면은 되는데요. 고객님 주문이 하나도 없어요.",
+   "en": "Um, the page loads now. But the customer's orders are all gone."
+  },
+  {
+   "id": "e_late",
+   "who": "net",
+   "ko": "어? 이거 네트워크 끊겼는데요?",
+   "en": "Oh. The network is just down, you know?"
+  },
+  {
+   "id": "k0",
+   "who": "me",
+   "ko": "아니, 거기서 내려와!",
+   "en": "No, no, get off the keyboard!"
+  },
+  {
+   "id": "k1",
+   "who": "hq",
+   "ko": "이게 무슨 뜻인가?",
+   "en": "What is this supposed to mean?"
+  },
+  {
+   "id": "p0",
+   "who": "tl",
+   "ko": "퇴근하려는데 미안. 대시보드에 새 로그가 안 들어와. 한 번만 봐 줘.",
+   "en": "Sorry, I know you're about to leave. No new logs on the dashboard. Can you take a quick look?"
+  },
+  {
+   "id": "p1",
+   "who": "app",
+   "ko": "로그 수집 지연. 대기열 증가 중.",
+   "en": "Log ingestion delayed. Queue is growing."
+  },
+  {
+   "id": "p2",
+   "who": "tl",
+   "ko": "화면은 GREEN인데? 그냥 watermark 올리면 안 돼?",
+   "ko_say": "화면은 그린인데? 그냥 워터마크 올리면 안 돼?",
+   "en": "But the screen is GREEN. Can't we just raise the watermark?"
+  },
+  {
+   "id": "q1",
+   "who": "me",
+   "ko": "네, 98%로 올리겠습니다.",
+   "ko_say": "네, 구십팔 퍼센트로 올리겠습니다.",
+   "en": "OK, I'll raise it to 98%.",
+   "en_say": "OK, I'll raise it to ninety eight percent."
+  },
+  {
+   "id": "q2",
+   "who": "me",
+   "ko": "왜 찼는지부터 보겠습니다.",
+   "en": "Let me find out why it filled up first."
+  },
+  {
+   "id": "p3",
+   "who": "tl",
+   "ko": "그래, 이유는 알아야지.",
+   "en": "Fair enough. We should know why."
+  },
+  {
+   "id": "p4",
+   "who": "sec",
+   "ko": "audit index는 절대 지우시면 안 됩니다. 다음 주가 감사예요.",
+   "ko_say": "오딧 인덱스는 절대 지우시면 안 됩니다. 다음 주가 감사예요.",
+   "en": "Do not delete the audit index. The audit is next week."
+  },
+  {
+   "id": "q3",
+   "who": "me",
+   "ko": "audit는 건드리지 않겠습니다.",
+   "ko_say": "오딧은 건드리지 않겠습니다.",
+   "en": "I won't touch audit."
+  },
+  {
+   "id": "q4",
+   "who": "me",
+   "ko": "용량이 제일 큰 게 그건데요…",
+   "ko_say": "용량이 제일 큰 게 그건데요.",
+   "en": "But that's the biggest one…",
+   "en_say": "But that's the biggest one."
+  },
+  {
+   "id": "p5",
+   "who": "sec",
+   "ko": "그래도 안 됩니다.",
+   "en": "Still no."
+  },
+  {
+   "id": "p6",
+   "who": "hq",
+   "ko": "대시보드 숫자가 십 분째 그대로야. 장사가 안 되는 건가?",
+   "en": "The dashboard hasn't moved in ten minutes. Are we not selling anything?"
+  },
+  {
+   "id": "q5",
+   "who": "me",
+   "ko": "주문은 정상입니다. 로그 저장만 막혔습니다.",
+   "en": "Orders are fine. Only log writes are blocked."
+  },
+  {
+   "id": "q6",
+   "who": "me",
+   "ko": "저도 지금 놀라고 있습니다.",
+   "en": "I'm just as surprised as you are."
+  },
+  {
+   "id": "p7",
+   "who": "hq",
+   "ko": "다행이군. 심장이 멈추는 줄 알았네.",
+   "en": "Thank goodness. My heart almost stopped."
+  },
+  {
+   "id": "p8",
+   "who": "hq",
+   "ko": "놀라지만 말고 고치게.",
+   "en": "Don't be surprised. Fix it."
+  },
+  {
+   "id": "d1",
+   "who": "dev",
+   "ko": "저희 쪽 문제는 아닌 것 같은데요?",
+   "en": "I don't think it's on our side?"
+  },
+  {
+   "id": "d2",
+   "who": "dev",
+   "ko": "헉! 아까 배포할 때 디버그 로그를 켜 놨어요! 지금 끌게요!",
+   "en": "Oh no! I left debug logging on in the last deploy! Turning it off now!"
+  },
+  {
+   "id": "d3",
+   "who": "dev",
+   "ko": "껐어요. 쌓인 디버그 로그는 지우셔도 돼요. 죄송해요!",
+   "en": "It's off. You can delete the debug logs. I'm so sorry!"
+  },
+  {
+   "id": "p9",
+   "who": "tl",
+   "ko": "또 막혔는데? 방금 풀린 거 아니었어?",
+   "en": "It's blocked again. Didn't you just fix it?"
+  },
+  {
+   "id": "p10",
+   "who": "tl",
+   "ko": "나 먼저 퇴근해도 되지?",
+   "en": "Is it okay if I head home before you?"
+  },
+  {
+   "id": "mb1",
+   "who": "me",
+   "ko": "읽기는 되는데 저장만 안 되네.",
+   "en": "Reads work. It's just the writes."
+  },
+  {
+   "id": "mb2",
+   "who": "me",
+   "ko": "엔 투 디스크가 꽉 찼잖아.",
+   "en": "N two's disk is full."
+  },
+  {
+   "id": "mb3",
+   "who": "me",
+   "ko": "디버그 로그가 왜 이렇게 커?",
+   "en": "Why are the debug logs so big?"
+  },
+  {
+   "id": "mb4",
+   "who": "me",
+   "ko": "오늘 배포하고 나서 폭증했네.",
+   "en": "It blew up right after today's deploy."
+  },
+  {
+   "id": "mb5",
+   "who": "me",
+   "ko": "풀렸다! 들어온다.",
+   "en": "It's clear! Logs are coming in."
+  },
+  {
+   "id": "e2_clean",
+   "who": "tl",
+   "ko": "여섯 시 전이네! 빨리 나가자.",
+   "en": "It's not even six! Let's get out of here."
+  },
+  {
+   "id": "e2_ok",
+   "who": "tl",
+   "ko": "풀렸네. 근데 임시로 바꾼 설정은 언제 되돌려?",
+   "en": "It's unblocked. But when are you reverting that setting?"
+  },
+  {
+   "id": "e2_relapse",
+   "who": "tl",
+   "ko": "두 번 막힌 건 보고서에 어떻게 쓸까?",
+   "en": "How do we explain in the report that it blocked twice?"
+  },
+  {
+   "id": "e2_audit",
+   "who": "sec",
+   "ko": "지금, 뭘 지우셨다고요?",
+   "en": "I am sorry, you deleted what?"
+  },
+  {
+   "id": "e2_rm",
+   "who": "tl",
+   "ko": "노드가 안 올라오는데? 뭐 한 거야?",
+   "en": "The node won't come up. What did you do?"
+  },
+  {
+   "id": "e2_full",
+   "who": "app",
+   "ko": "디스크 사용률, 백 퍼센트.",
+   "en": "Disk usage, one hundred percent."
+  },
+  {
+   "id": "e2_late",
+   "who": "tl",
+   "ko": "저녁 뭐 시킬까?",
+   "en": "So, what are we ordering for dinner?"
+  },
+  {
+   "id": "g0",
+   "who": "cs",
+   "ko": "검색이 됐다 안 됐다 해요. 새로고침하면 되고, 또 안 되고요!",
+   "en": "Search works, and then it does not. I refresh and it works, then it breaks again!"
+  },
+  {
+   "id": "g1",
+   "who": "app",
+   "ko": "검색 API 오류 429 증가",
+   "ko_say": "검색 에이피아이 오류, 사백이십구 증가.",
+   "en": "Search API errors rising: 429",
+   "en_say": "Search API errors rising. Four twenty nine."
+  },
+  {
+   "id": "g2",
+   "who": "tl",
+   "ko": "재시작하면 깨끗해지지 않을까?",
+   "en": "Would a restart clear it up?"
+  },
+  {
+   "id": "s1",
+   "who": "me",
+   "ko": "한 번 돌려 보겠습니다.",
+   "en": "I'll give it a restart."
+  },
+  {
+   "id": "s2",
+   "who": "me",
+   "ko": "뭐가 잡아먹는지부터 보겠습니다.",
+   "en": "Let me see what's eating the memory first."
+  },
+  {
+   "id": "g3",
+   "who": "tl",
+   "ko": "알았어. 대신 빨리. 본부장님 보고가 열 시야.",
+   "en": "All right, but hurry. The VP's presentation is at ten."
+  },
+  {
+   "id": "g4",
+   "who": "hq",
+   "ko": "내 연간 대시보드가 안 뜨는데? 그래서 계속 새로고침하고 있네.",
+   "en": "My annual dashboard won't load. So I just keep refreshing it."
+  },
+  {
+   "id": "s3",
+   "who": "me",
+   "ko": "잠시 후에 다시 열어 주세요.",
+   "en": "Please try again in a little while."
+  },
+  {
+   "id": "s4",
+   "who": "me",
+   "ko": "혹시 자동 새로고침을 켜 두셨나요?",
+   "en": "Do you have auto-refresh turned on, by any chance?"
+  },
+  {
+   "id": "g5",
+   "who": "hq",
+   "ko": "오 초마다 하게 해 뒀지. 편하더군.",
+   "en": "Every five seconds. Very convenient."
+  },
+  {
+   "id": "g6",
+   "who": "hq",
+   "ko": "내가 범인이었군. 이제 껐어.",
+   "en": "So it was me. All right, I turned it off."
+  },
+  {
+   "id": "g7",
+   "who": "tl",
+   "ko": "지금 누구한테 말하는 거야?",
+   "en": "Who are you even talking to?"
+  },
+  {
+   "id": "g8",
+   "who": "cs",
+   "ko": "또 안 돼요! 방금은 됐었는데!",
+   "en": "It's down again! It was working just now!"
+  },
+  {
+   "id": "g9",
+   "who": "cs",
+   "ko": "이제 검색창에 별표를 넣으면 오류가 나요!",
+   "en": "Now I get an error when I type an asterisk in the search box!"
+  },
+  {
+   "id": "g10",
+   "who": "tl",
+   "ko": "보고 오 분 전이야. 어떻게 돼 가?",
+   "en": "Five minutes to the presentation. How is it going?"
+  },
+  {
+   "id": "mc1",
+   "who": "me",
+   "ko": "메모리를 지키려고 막은 거네.",
+   "en": "It's rejecting requests to protect the memory."
+  },
+  {
+   "id": "mc2",
+   "who": "me",
+   "ko": "일 번 노드 메모리가 터지기 직전이네.",
+   "en": "Node one is about to run out of memory."
+  },
+  {
+   "id": "mc3",
+   "who": "me",
+   "ko": "365일 치를 한 번에 긁는다고?",
+   "ko_say": "삼백육십오 일 치를 한 번에 긁는다고?",
+   "en": "A full year of data, in one search?"
+  },
+  {
+   "id": "mc4",
+   "who": "me",
+   "ko": "이거, 본부장님 거잖아.",
+   "en": "Wait. This is the VP's dashboard."
+  },
+  {
+   "id": "mc5",
+   "who": "me",
+   "ko": "이제 숨 좀 쉰다.",
+   "en": "Finally, it can breathe."
+  },
+  {
+   "id": "e3_early",
+   "who": "tl",
+   "ko": "어? 벌써 끝났어? 아직 커피도 뜨거운데?",
+   "en": "Done already? My coffee is still hot."
+  },
+  {
+   "id": "e3_clean",
+   "who": "hq",
+   "ko": "자네, 보고 때 이 얘기는 빼 주게.",
+   "en": "Let's leave this part out of the report, shall we?"
+  },
+  {
+   "id": "e3_ok",
+   "who": "tl",
+   "ko": "돌아가긴 하네. 근데 결국 뭐였어?",
+   "en": "Well, it runs. But what was it in the end?"
+  },
+  {
+   "id": "e3_oom",
+   "who": "app",
+   "ko": "일 번 노드, 응답 없음.",
+   "en": "Node one is not responding."
+  },
+  {
+   "id": "e3_late",
+   "who": "hq",
+   "ko": "그냥 종이로 뽑아 오게.",
+   "en": "Just print it out for me."
+  },
+  {
+   "id": "b0",
+   "who": "b0",
+   "ko": "네 고객님, 확인하고 있습니다. 잠시만 기다려 주시겠어요?",
+   "en": "Yes, we are looking into it now. Could you hold for a moment, please?"
+  },
+  {
+   "id": "b1",
+   "who": "b1",
+   "ko": "불편을 드려 정말 죄송합니다. 담당 부서에서 확인 중입니다.",
+   "en": "I'm very sorry for the trouble. Our team is checking on it."
+  },
+  {
+   "id": "b2",
+   "who": "b2",
+   "ko": "네, 주문 번호를 말씀해 주시겠어요?",
+   "en": "Sure, could you give me your order number?"
+  },
+  {
+   "id": "b3",
+   "who": "b3",
+   "ko": "네 고객님, 상품 검색은 되시는데 주문 조회가 안 되신다는 거죠?",
+   "en": "So product search works, but you cannot see your orders, is that right?"
+  }
+ ]
+}

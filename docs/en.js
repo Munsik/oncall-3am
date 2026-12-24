@@ -1,6 +1,9 @@
 // 영어 번역. 왼쪽은 화면의 한국어 원문, 오른쪽은 영어입니다.
 // 숫자나 이름이 섞이는 문장은 game.js의 PAT에서 처리합니다.
 const DIC = {
+  "이 장애를 실제로 진단하는 방법 읽기": "How to diagnose this for real",
+  "다음엔 막을 수 있게, 진단 순서 보기": "Stop it next time: see how to diagnose it",
+  "더 읽기:": "More:",
   "글의 실측과 진단 순서를 바탕으로 만들었습니다. 목소리는 AI 음성입니다.": "is where the test results and diagnosis steps come from. All voices are AI-generated.",
   "새벽 3시 장애 당직": "On Call at 3 A.M.",
   "전화가 울립니다. 화면은 GREEN인데 사람들은 안 된다고 합니다. 시간은 실제로 흐르고, 무엇을 할지는 전부 직접 고릅니다.": "The phone rings. The dashboard says GREEN, but people say it's broken. The clock runs in real time, and every move is yours.",

@@ -108,6 +108,7 @@ h1,h2{font-family:var(--disp);font-weight:400;line-height:1.08;margin:0}
 #end h2{font-size:28px;margin:44px 0 12px}
 .st{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:26px 0;border-top:3px solid var(--ink);padding-top:14px}.st b{display:block;font:400 clamp(26px,4.4vw,44px)/1.1 var(--disp)}.st span{font-size:14px;color:var(--dim)}
 .ln{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:10px;margin:7px 0;font-size:14px}.ln div{height:36px;background:var(--wall);position:relative;overflow:hidden}.ln i{position:absolute;top:0;bottom:0}
+#end #lk{display:block;max-width:640px;background:var(--y);color:#120b16;text-decoration:none;padding:16px 20px;border-radius:8px;margin-top:20px}#lk b{display:block;font:400 22px/1.25 var(--disp)}#lk b::after{content:" →"}#lk span{font-size:15px}#end #lk:hover{background:#ffd966}
 #gap{color:var(--y);font-weight:700}
 #logl{padding:0;list-style:none;display:grid;gap:5px;font-size:15px}#logl li{display:grid;grid-template-columns:52px 1fr;gap:10px}#logl time{font-family:var(--mono);color:var(--dim)}
 #fx{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}#fx button{background:var(--paper);color:var(--paperink);text-align:left;padding:16px;font-weight:700;font-size:17px;display:flex;flex-direction:column;gap:8px}#fx span{font-weight:400;font-size:15px}#fx .y{background:var(--g)}#fx .x{background:var(--r);color:#fff}
@@ -119,11 +120,12 @@ h1,h2{font-family:var(--disp);font-weight:400;line-height:1.08;margin:0}
 <section id="end" hidden><p id="ek"></p><h1 id="et" tabindex="-1"></h1><p id="ep"></p><p id="ec"></p><div class="st" id="es"></div>
 <h2>화면과 실제 사이에 있었던 시간</h2><div id="tl"></div><p id="gap"></p>
 <p id="why"></p>
+<a id="lk" href="https://munsik.github.io/engineering-notes/operations/"><b></b><span></span></a>
 <h2>내가 한 일</h2><ol id="logl"></ol>
 <h2>아침 회의: 무엇을 바꿀까요?</h2><div id="fx"></div>
 <h2>결말 도감</h2><ul id="dex"></ul>
 <div class="bt"><button class="cta" id="nxt"></button><button id="again">다시 하기</button><button id="menu">사건 고르기</button><button id="cp">결과 복사</button></div>
-<small><span id="src"></span> 목소리는 AI 음성 합성(Supertonic 3)으로 만들었습니다.<br>자세한 내용: <a id="lk" href="https://munsik.github.io/engineering-notes/operations/"></a> · <a id="rb" href="https://munsik.github.io/engineering-notes/operations/10-incident-runbook/">장애 대응 첫 30분</a></small>
+<small><span id="src"></span> 목소리는 AI 음성 합성(Supertonic 3)으로 만들었습니다.<br>더 읽기: <a id="rb" href="https://munsik.github.io/engineering-notes/operations/10-incident-runbook/">장애 대응 첫 30분</a> · <a id="hm" href="https://munsik.github.io/engineering-notes/">Engineering Notes</a></small>
 </section>
 
 <script src="voice.js"></script>

@@ -68,7 +68,7 @@ function tr(s){if(LANG=='ko'||!s)return s;if(DIC[s]!=null)return DIC[s];if(s.inc
 const sec=x=>LANG=='ko'?x+'초':x+'s',NOTES=()=>`https://munsik.github.io/engineering-notes/${LANG=='ko'?'':'en/'}operations/`;
 const TN=[],TA=[];{const w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode())if(/[가-힣]/.test(n.data)&&!/SCRIPT|STYLE/.test(n.parentNode.tagName))TN.push([n,n.data]);document.querySelectorAll('[aria-label]').forEach(e=>TA.push([e,e.getAttribute('aria-label')]))}
 function setLang(l){LANG=l;document.documentElement.lang=l;document.title=NAMES[l];for(const[n,s]of TN)n.data=s.replace(s.trim(),tr(s.trim()));for(const[e,s]of TA)e.setAttribute('aria-label',tr(s));
- $('snd').textContent=tr(on?'소리 켜짐':'소리 꺼짐');$('lang').textContent=l=='ko'?'English':'한국어';$('lang').lang=l=='ko'?'en':'ko';$('src0').href=NOTES().replace('operations/','');$('rb').href=NOTES()+'10-incident-runbook/';loadVoice();cases()}
+ $('snd').textContent=tr(on?'소리 켜짐':'소리 꺼짐');$('lang').textContent=l=='ko'?'English':'한국어';$('lang').lang=l=='ko'?'en':'ko';$('src0').href=$('hm').href=NOTES().replace('operations/','');$('rb').href=NOTES()+'10-incident-runbook/';loadVoice();cases()}
 $('lang').onclick=()=>{const l=LANG=='ko'?'en':'ko';try{localStorage.setItem('night3.lang',l)}catch(e){}Q.set('lang',l);history.replaceState(null,'','?'+Q);setLang(l)};
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(NAMES[h]&&h!=LANG&&!$('intro').hidden)setLang(h)});
 /* ---------- 상태 ---------- */
@@ -314,7 +314,7 @@ function result(){run=false;S.over=1;cancelAnimationFrame(raf);const k=E.pick(),
  const end=S.t,col={GREEN:'#3ecf7c',RED:'#ff3d2e',YELLOW:'#ffc93c',DOWN:'#8a7a88'},seg=f=>{let o='',s=0,c=f(S.hist[0]);S.hist.concat([null]).forEach(h=>{const n=h&&f(h);if(n!==c){const e=h?h[0]:end;o+=`<i style="left:${s/end*100}%;width:${(e-s)/end*100}%;background:${c}"></i>`;s=e;c=n}});return o};
  $('tl').innerHTML=[['cluster health',h=>col[h[1]]],[E.lanes[0],h=>h[2]?col.GREEN:col.RED],[E.lanes[1],h=>h[3]?col.GREEN:col.RED]].map(([n,f])=>`<div class="ln">${tr(n)}<div>${seg(f)}</div></div>`).join('');
  let lie=0;S.hist.forEach((h,i)=>{if(i&&h[1]=='GREEN'&&!h[2])lie+=h[0]-S.hist[i-1][0]});$('gap').textContent=tr(E.gap(lie.toFixed(1)));$('why').innerHTML=tr(E.why);$('src').textContent=tr(E.src);
- $('lk').href=NOTES()+E.link[0]+'/';$('lk').textContent=tr(E.link[1]);
+ $('lk').href=NOTES()+E.link[0]+'/';$('lk').firstChild.textContent=tr(fixd?'이 장애를 실제로 진단하는 방법 읽기':'다음엔 막을 수 있게, 진단 순서 보기');$('lk').lastChild.textContent='Engineering Notes · '+tr(E.link[1]);
  $('logl').innerHTML=S.log.map(l=>`<li><time>${sec(l[0].toFixed(0))}</time><span>${tr(l[1])}</span></li>`).join('')||`<li><time>-</time><span>${tr('아무것도 하지 않았다')}</span></li>`;
  $('fx').innerHTML=E.FX.map((f,i)=>`<button data-i="${i}">${tr(f[0])}<span>${tr('눌러서 확인')}</span></button>`).join('');
  $('fx').onclick=e=>{const b=e.target.closest('button');if(!b)return;const f=E.FX[b.dataset.i];b.className=f[1]?'y':'x';b.lastChild.textContent=tr(f[2]);play(f[1]?'good':'bad')};

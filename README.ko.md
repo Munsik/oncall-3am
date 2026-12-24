@@ -31,7 +31,13 @@
 
 ```sh
 python3 -m http.server -d docs 8000    # http://127.0.0.1:8000/?lang=ko
-python3 tests/endings.py               # 한국어와 영어로 결말 18개를 모두 플레이
+```
+
+결말 18개를 한국어와 영어로 모두 플레이해 보는 테스트도 있습니다. Playwright를 설치하고 실행합니다.
+
+```sh
+pip install playwright && playwright install chromium
+python3 tests/endings.py
 ```
 
 | 파일 | 내용 |

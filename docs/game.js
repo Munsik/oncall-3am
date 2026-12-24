@@ -2,7 +2,7 @@
 const $=i=>document.getElementById(i),RED=32.9;
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 $('rainlines').innerHTML=Array.from({length:46},(_,i)=>{const x=90+(i*97)%410,y=30+(i*61)%330;return `<line x1="${x}" y1="${y}" x2="${x-5}" y2="${y+24}" style="animation-delay:-${(i*.13)%.7}s"/>`}).join('');
-const frame=()=>{const n=innerWidth<820;const g=document.querySelector('#intro>svg');g.setAttribute('viewBox',n?'420 30 650 550':'0 0 1200 580');g.setAttribute('preserveAspectRatio',n?'xMidYMax slice':'xMidYMax meet');$('phw').setAttribute('transform',n?'translate(-165 14)':'')};frame();addEventListener('resize',frame);
+const frame=()=>{const n=innerWidth<820;const g=document.querySelector('#intro>svg');const a=g.clientWidth/g.clientHeight||1,W=Math.max(660,550*a),H=W/a;g.setAttribute('viewBox',n?`${642-W/2} ${580-H} ${W} ${H}`:'0 0 1200 580');g.setAttribute('preserveAspectRatio',n?'xMidYMax slice':'xMidYMax meet');$('phw').setAttribute('transform',n?'translate(-165 14)':'')};frame();new ResizeObserver(frame).observe(document.querySelector('#intro>svg'));
 
 /* ---------- 소리: 파일 없이 전부 합성 ---------- */
 let A=null,on=true,out,amb,noiseB,hum,rainG,step=0,nextStep=0,nextHeart=0;

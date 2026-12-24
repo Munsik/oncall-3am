@@ -31,7 +31,13 @@ There is no build step. GitHub Pages serves [docs/](docs/) on `main`.
 
 ```sh
 python3 -m http.server -d docs 8000    # http://127.0.0.1:8000/?lang=en
-python3 tests/endings.py               # plays all 18 endings in Korean and English
+```
+
+To play all 18 endings in Korean and English automatically, install Playwright and run the test.
+
+```sh
+pip install playwright && playwright install chromium
+python3 tests/endings.py
 ```
 
 | File | What it holds |
